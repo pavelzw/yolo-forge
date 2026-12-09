@@ -1,5 +1,5 @@
 context:
-  version: 0.1.12
+  version: 0.1.15
 
 package:
   name: t3code
@@ -12,22 +12,22 @@ source:
   - if: linux and x86_64
     then:
       url: https://github.com/pingdotgg/t3code/releases/download/v${{ version }}/t3-${{ version }}-linux-x64.tar.gz
-      sha256: 9ba3db46e3554fb9970fd5ede9e823c2f6d6f6763f40340bd4c8ef6b09501c54
+      sha256: ea80913cdfb6c823614cac110dc86b32dc7a9fb3369cedacea029ef08414e7a4
       target_directory: t3code
   - if: linux and aarch64
     then:
       url: https://github.com/pingdotgg/t3code/releases/download/v${{ version }}/t3-${{ version }}-linux-arm64.tar.gz
-      sha256: 29cfbab19117aa436f1700382afb9cfe5d7ef47609cabba9356271a0bca5ad98
+      sha256: e7dc5bb8d5fd0059fbca314810fd12e5e42b65f4222514059e6cd1b8c4670015
       target_directory: t3code
   - if: osx and arm64
     then:
       url: https://github.com/pingdotgg/t3code/releases/download/v${{ version }}/t3-${{ version }}-darwin-arm64.tar.gz
-      sha256: 1b78c9754160623661c5942a7e22f5a62a64bf1f96ab397f50bbc7c6b6115ca4
+      sha256: df287940e8c75b23f766bc77110351e1d4569ab9e9e62773cc4e3adbe1009d64
       target_directory: t3code
   - if: win
     then:
       url: https://github.com/pingdotgg/t3code/releases/download/v${{ version }}/t3-${{ version }}-win32-x64.zip
-      sha256: 78538f991f22dad437fb52b6ec2064d6473fb6940266b784f68a2431f55d6106
+      sha256: f385c865f277f9d6af8f97f5aa834b651d8b7e664226958f56d04e86bb5c3cab
       target_directory: t3code
   - url: https://raw.githubusercontent.com/pingdotgg/t3code/refs/tags/v${{ version }}/LICENSE
     sha256: 935d8f2af0c703f9c39517ee57cc4930b19d02d533be930b63f0e82f93614b43
